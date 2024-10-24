@@ -110,7 +110,6 @@ git status
 Analizar la salida en consola
 
 19.  Ejecutar el comando
-
 git add .
 ![Captura de pantalla 2024-10-23 231927](https://github.com/user-attachments/assets/52dd385e-5431-424a-b2ad-cd470988ead7)
 
